@@ -1,0 +1,8 @@
+# The registries CMU Web publishes to, in the order the pages show them. Each
+# id matches a package's registry in packages.json (tools/packages.py).
+- id: npm
+  name: npm
+- id: pypi
+  name: PyPI
+- id: rubygems
+  name: RubyGems

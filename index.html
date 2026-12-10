@@ -32,6 +32,26 @@ breadcrumbs: false
   {%- endfor %}
 </div>
 
+<div class="grid column3 grey boxes" id="packages">
+  <h1 class="cmu-grid-full">Packages</h1>
+  <p class="cmu-grid-full">Install CMU Web's code from the registry your project already uses.</p>
+  {%- comment -%} Each registry's packages, from _data/packages.json (tools/packages.py) {%- endcomment %}
+  {%- for registry in site.data.registries %}
+  {%- assign listed = site.data.packages | where: "registry", registry.id %}
+  {%- if listed.size > 0 %}
+  <div>
+    <h2><a href="packages.html#{{ registry.id }}">{{ registry.name }}</a></h2>
+    <p>
+      {%- for p in listed %}
+      {%- unless forloop.first %}<br />{% endunless -%}
+      <code>{{ p.name | escape }}</code>
+      {%- endfor -%}
+    </p>
+  </div>
+  {%- endif %}
+  {%- endfor %}
+</div>
+
 <div class="grid column3 teal boxes">
   <h1 id="in-use">See CMU Web in Use</h1>
   <div>

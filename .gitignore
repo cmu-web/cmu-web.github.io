@@ -6,3 +6,5 @@ vendor/
 _data/gallery.json
 # Written by tools/projects.py at build time from the projects' repositories
 _data/projects.json
+# Written by tools/packages.py at build time from the repositories and registries
+_data/packages.json

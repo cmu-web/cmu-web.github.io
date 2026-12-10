@@ -39,6 +39,11 @@ jobs:
       - run: python3 tools/projects.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      # The packages, from the repositories and their registries, into
+      # _data/packages.json
+      - run: python3 tools/packages.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       # Each project's gallery, merged into _data/gallery.json
       - run: python3 tools/gallery.py
       - uses: ruby/setup-ruby@20eb24b0d509e2b9ed9b6d42ddfeb992915e0564 # v1.341.0
