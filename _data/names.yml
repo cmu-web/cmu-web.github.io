@@ -1,0 +1,128 @@
+# Every CMU Web name, by kind, for the Names page (names.md): built,
+# coming and reserved. repo links a row to the project's page from
+# _data/projects.json. tagline and heading may hold HTML; leave either out
+# when it isn't set yet.
+- kind: Tools
+  rows:
+    - name: Carnegie Mellon Web Kilt
+      repo: cmu-web-kilt
+      for: Components for CMU sites and apps
+      tagline: Tailored to the CMU web template
+      heading: Made to Measure for CMU Sites and Apps
+      status: Released
+    - name: PlaceMellon
+      repo: cmu-web-placemellon
+      for: Placeholder photos
+      tagline: My art is in the work
+      heading: Placeholder Images, Fresh From the Mellon Patch
+      status: Released
+    - name: QRnegie
+      repo: cmu-web-qrnegie
+      for: QR codes
+      tagline: Scotty, beam me there
+      heading: QR Codes With a Little More Bite
+      status: Released
+    - name: FencePost
+      repo: cmu-web-fencepost
+      for: Link previews
+      tagline: Put your best page forward
+      heading: Good Previews Make Good Neighbors
+      status: Released
+    - name: The Cut List
+      repo: cmu-web-cut-list
+      for: Banners, headers and icons
+      tagline: Measure twice, cut once
+      heading: Images That Make the Cut
+      status: In progress
+    - name: Tartan Pages
+      for: A people directory app
+      status: Not started
+- kind: Tool Add-Ons
+  rows:
+    - name: Kilt MCP Server
+      for: AI coding agents that use the Web Kilt
+      status: Released
+    - name: CMU Web Style
+      for: RuboCop and erb_lint settings for Rails apps
+      status: Released
+- kind: Site Themes
+  rows:
+    - name: Jekyll & Plaid
+      repo: cmu-web-jekyll-and-plaid
+      for: Jekyll and GitHub Pages
+      tagline: A theme with a checkered past
+      heading: CMU Style for Jekyll
+      status: Released
+    - name: Forbes & Moreword
+      repo: cmu-web-forbes-and-moreword
+      for: WordPress
+      tagline: You have the write of way
+      heading: CMU Style for WordPress
+      status: Released
+    - name: Docs & Donner
+      repo: cmu-web-docs-and-donner
+      for: MkDocs
+      tagline: Mk yourself at home
+      heading: CMU Style for MkDocs
+      status: In progress
+    - name: Quick & Doherty
+      repo: cmu-web-quick-and-doherty
+      for: MediaWiki
+      tagline: Looks official.<sup>[<i>citation needed</i>]</sup>
+      heading: CMU Style for MediaWiki
+      status: In progress
+    - name: Gesling & Go
+      repo: cmu-web-gesling-and-go
+      for: Hugo
+      tagline: Ready, set, publish
+      heading: CMU Style for Hugo
+      status: Not started
+    - name: Hunt & Gather
+      for: Google Sites
+      tagline: A site for sore eyes
+      heading: CMU Style for Google Sites
+      status: Not started
+    - name: Gates & Riddles
+      for: Sphinx
+      heading: CMU Style for Sphinx
+      status: Reserved
+- kind: App Themes
+  rows:
+    - name: Push & Porter
+      repo: cmu-web-push-and-porter
+      for: Forgejo
+      tagline: Commits on tap
+      heading: CMU Style for Forgejo
+      status: In progress
+    - name: Scaife & Sound
+      repo: cmu-web-scaife-and-sound
+      for: Vaultwarden
+      tagline: Keep it secret, keep it Scaife
+      heading: CMU Style for Vaultwarden
+      status: In progress
+    - name: Kith & Kirr
+      repo: cmu-web-kith-and-kirr
+      for: Grouper
+      tagline: Every Scot needs a clan
+      heading: CMU Style for Grouper
+      status: Released
+    - name: Highs & Hollows
+      for: Monitoring
+      status: Reserved
+    - name: Andrew & File
+      for: Document management
+      status: Reserved
+- kind: Document Themes
+  rows:
+    - name: Tech & Type
+      repo: cmu-web-tech-and-type
+      for: LaTeX and Typst
+      tagline: To whom it may kerncern
+      heading: CMU Style for LaTeX and Typst
+      status: In progress
+    - name: Proof & Baker
+      repo: cmu-web-proof-and-baker
+      for: Quarto
+      tagline: From scratch to scholarly
+      heading: CMU Style for Quarto
+      status: Not started

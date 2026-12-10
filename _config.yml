@@ -15,6 +15,7 @@ cmu:
     - gallery.html
     - about.md
     - suggest.html
+    - names.md
   # The menu ends with CMU Web on GitHub, the org
   github_link: false
   nav_links:
