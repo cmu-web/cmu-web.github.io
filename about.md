@@ -1,8 +1,7 @@
 ---
 title: About
 description: "What CMU Web is, who it's for and how to take part."
-nav_order: 7
-nav_secondary: true
+nav_order: 5
 ---
 
 # About CMU Web

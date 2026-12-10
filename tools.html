@@ -1,0 +1,15 @@
+---
+layout: sections
+title: Tools
+description: "Tools for Carnegie Mellon websites and web apps."
+nav_order: 1
+---
+<div class="grid column3 grey boxes" id="tools">
+  <h1 class="cmu-grid-full">Tools</h1>
+  <p class="cmu-grid-full">Tools for Carnegie Mellon websites and web apps.</p>
+  {%- comment -%} Each tool, from _data/projects.json (tools/projects.py) {%- endcomment %}
+  {%- assign tools = site.data.projects | where: "kind", "tool" %}
+  {%- for project in tools %}
+  {%- include project-card.html project=project %}
+  {%- endfor %}
+</div>

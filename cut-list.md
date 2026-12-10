@@ -2,7 +2,7 @@
 title: The Cut List
 repo: cmu-web-cut-list
 description: "Banners, headers and icons for the tools you use at CMU, sized and cropped in CMU style."
-nav_order: 5
+nav_exclude: true
 ---
 
 # The Cut List

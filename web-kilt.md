@@ -2,7 +2,7 @@
 title: Web Kilt
 repo: cmu-web-kilt
 description: "Components and working examples that fit Carnegie Mellon's web template, for CMS sites and web apps."
-nav_order: 1
+nav_exclude: true
 ---
 
 # Carnegie Mellon Web Kilt
