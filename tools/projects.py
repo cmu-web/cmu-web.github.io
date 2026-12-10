@@ -192,7 +192,7 @@ def sort_key(entry):
 
 def profile_table(projects):
     rows = ["| Project | Repository | What It Does |", "| --- | --- | --- |"]
-    for kind in ("tool", "theme-site", "theme-app"):
+    for kind in ("tool", "theme-site", "theme-app", "theme-document"):
         for p in projects:
             if p["kind"] == kind and p["repository"]:
                 rows.append(
