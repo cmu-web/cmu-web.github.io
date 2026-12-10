@@ -8,3 +8,6 @@ _data/gallery.json
 _data/projects.json
 # Written by tools/packages.py at build time from the repositories and registries
 _data/packages.json
+__pycache__/
+# lychee's link cache
+.lycheecache
