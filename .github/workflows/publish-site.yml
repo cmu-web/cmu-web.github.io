@@ -1,6 +1,6 @@
 name: Publish Site
 
-# Builds the CMU Web home page (https://cmu-web.github.io/) with Jekyll and
+# Builds the CMU Web home page (https://cmu-web.andrew.cmu.edu/) with Jekyll and
 # publishes it to GitHub Pages. First it lists the projects from their own
 # repositories (tools/projects.py) and merges each project's
 # docs/gallery.json into the Gallery (tools/gallery.py); a project that can't

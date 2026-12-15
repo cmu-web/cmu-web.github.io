@@ -1,9 +1,9 @@
-# The cmu-web org's home page, at https://cmu-web.github.io/. Built with
+# The cmu-web org's home page, at https://cmu-web.andrew.cmu.edu/. Built with
 # Jekyll & Plaid; index.html is the page.
 remote_theme: cmu-web/cmu-web-jekyll-and-plaid
 title: CMU Web
 description: Plaid over IP
-url: https://cmu-web.github.io
+url: https://cmu-web.andrew.cmu.edu
 cmu:
   google_tag: GTM-N5HJLCRM
   # The tabs: Home first, then the main pages
