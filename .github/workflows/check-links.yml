@@ -30,7 +30,7 @@ jobs:
           python3 tools/gallery.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - uses: ruby/setup-ruby@20eb24b0d509e2b9ed9b6d42ddfeb992915e0564 # v1.341.0
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: "3.3"
           bundler-cache: true
@@ -58,7 +58,7 @@ jobs:
             --search 'in:title "Broken Links on the Site"' --json number --jq '.[0].number // empty')
           echo "number=$number" >> "$GITHUB_OUTPUT"
       - if: steps.lychee.outputs.exit_code != 0
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: Broken Links on the Site
           content-filepath: lychee/out.md
